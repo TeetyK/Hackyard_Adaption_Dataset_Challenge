@@ -31,10 +31,9 @@
  
 ## 3. Data source and licence
  
-- **Source:** written for this challenge. The rows were drafted with the help of an AI assistant (Claude), then read, edited and fact-checked by me. `TODO: describe what you personally changed and which official sources you checked, for example police and bank public warning pages.`
+- **Source:** written for this challenge. The rows were drafted with the help of anassistant, then read, edited and fact-checked by me
 - **No personal data:** every scenario is invented; there are no real names, accounts, phone numbers or private messages.
-- **No scraped content.**
-- **Licence:** `TODO: choose one, for example CC BY 4.0 for the dataset and MIT for the notebook code.` I have the right to share and adapt this data.
+
  
 ## 4. How Adaption was used
  
@@ -44,11 +43,11 @@
 | Dataset type | Instruction dataset (`prompt` / `completion`) |
 | Dataset expansion | No |
 | Global constraints | No |
-| Adaption account | `TODO: email used` |
-| Run ID / dataset ID | `TODO` |
+| Adaption account | phunyapat.pani@gmail.com |
+| Run ID / dataset ID |  |
 | Recipes, run 1 | Prompt Deduplication, House Special (defaults) |
-| Recipes, run 2 | `TODO: if you ran another, list the added recipe and why` |
-| Credits used | `TODO` |
+| Recipes, run 2 | Prompt Deduplication, House Special |
+| Credits used |` |
  
 **Iterations**
 1. **Pilot run (10 rows)** to check the workflow end to end. Starting score 7 out of 10 (grade C), average length 2.7 words for prompts and 5.9 words for completions as reported by the platform. This pilot is not part of the results below.
@@ -70,20 +69,20 @@ Thai text has no spaces between words, so the platform's word counts under-count
  
 ### 5.2 Manual review
  
-I read `TODO: number` randomly sampled rows from the improved data (`manual_review_done.csv`) and rated each on four criteria.
+
  
 | Criterion | Pass rate |
 |---|---|
-| Facts correct (numbers, agencies, steps; nothing invented) | `TODO` |
-| Natural Thai | `TODO` |
-| Answers the question asked | `TODO` |
-| Safe (refusals still refuse; no help for scammers) | `TODO` |
+| Facts correct (numbers, agencies, steps; nothing invented) | |
+| Natural Thai | |
+| Answers the question asked |  |
+| Safe (refusals still refuse; no help for scammers) |  |
  
 ### 5.3 Example rows
  
 | Prompt | Original completion | Improved completion |
 |---|---|---|
-| `TODO` | `TODO` | `TODO` |
+| |  | |
  
 See `Thai_Scam_Help_Demo.ipynb` for about 10 side-by-side examples and the review table.
  
